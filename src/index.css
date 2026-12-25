@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --ml-midnight: #171522;
+    --ml-plum: #39304D;
+    --ml-muted: #786A9B;
+    --ml-soft: #B7A9D1;
+    --ml-cloud: #F4F1F8;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--ml-midnight);
+    background-color: var(--ml-cloud);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Clean Light Surface Card with subtle lavender shadow */
+.ml-card-light {
+  background: #FFFFFF;
+  border: 1px solid rgba(183, 169, 209, 0.55);
+  box-shadow: 0 12px 32px -16px rgba(57, 48, 77, 0.16);
+}
+
+/* Clean Dark Surface Card */
+.ml-card-dark {
+  background: rgba(57, 48, 77, 0.36);
+  border: 1px solid rgba(183, 169, 209, 0.22);
+  box-shadow: 0 16px 38px -18px rgba(10, 8, 18, 0.65);
+}
+
+/* Subtle architectural grid for Midnight sections */
+.ml-grid-midnight {
+  background-color: var(--ml-midnight);
+  background-image:
+    linear-gradient(to right, rgba(183, 169, 209, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(183, 169, 209, 0.05) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--ml-cloud);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ml-muted);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ml-plum);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
