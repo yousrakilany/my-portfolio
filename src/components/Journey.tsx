@@ -27,7 +27,7 @@ export const Journey: React.FC = () => {
                 </h2>
               </div>
               <p className="text-xs sm:text-sm text-[var(--ml-muted)]">
-                Select a year to inspect milestones and achievements.
+                Select a stage to inspect milestones and experience.
               </p>
             </div>
 
@@ -41,7 +41,7 @@ export const Journey: React.FC = () => {
               <div
                 role="tablist"
                 aria-label="Professional Journey Milestones"
-                className="grid grid-cols-2 sm:grid-cols-4 gap-3 relative z-10"
+                className="grid grid-cols-1 sm:grid-cols-3 gap-3 relative z-10"
               >
                 {journeyMilestones.map((milestone, index) => {
                   const isSelected = index === activeIndex;
@@ -149,7 +149,7 @@ export const Journey: React.FC = () => {
               <div className="flex items-center gap-2.5">
                 <Briefcase className="w-4 h-4 text-[var(--ml-plum)]" />
                 <h3 className="font-display text-lg sm:text-xl font-bold text-[var(--ml-midnight)]">
-                  Core Responsibilities at MegaDev
+                  My Experience &amp; Responsibilities
                 </h3>
               </div>
 
@@ -187,11 +187,6 @@ export const Journey: React.FC = () => {
                   <h4 className="font-display text-lg font-bold text-[var(--ml-midnight)]">
                     {activePillar.code}. {activePillar.title}
                   </h4>
-                  {activePillar.subtitle && (
-                    <p className="text-xs font-mono text-[var(--ml-plum)] mt-1">
-                      {activePillar.subtitle}
-                    </p>
-                  )}
                 </div>
 
                 <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">

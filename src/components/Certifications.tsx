@@ -49,10 +49,6 @@ export const Certifications: React.FC = () => {
                 </h3>
                 <p className="text-xs font-semibold text-[var(--ml-plum)] mt-1">{item.issuer}</p>
                 <p className="text-[11px] font-mono text-[var(--ml-muted)] mt-0.5">{item.period}</p>
-
-                <p className="mt-3 text-sm text-[var(--ml-plum)]/90 leading-relaxed">
-                  {item.description}
-                </p>
               </div>
 
               <ul className="mt-5 pt-4 border-t border-[var(--ml-soft)]/50 space-y-1.5">

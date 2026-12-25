@@ -12,41 +12,43 @@ export interface ExperiencePillar {
   id: string;
   code: string;
   title: string;
-  subtitle?: string;
   items: string[];
 }
 
 export const experiencePillars: ExperiencePillar[] = [
   {
-    id: 'qa-testing',
+    id: 'quality-engineering',
     code: '01',
-    title: 'Quality Assurance & Testing',
+    title: 'Quality Engineering',
     items: [
-      'Analyze business requirements to catch gaps, risks, and edge cases early.',
-      'Execute Functional, Regression, Smoke, UI, and End-to-End testing.',
-      'Automate API & UI suites using REST Assured, Selenium, Java, and TestNG.',
-      'Validate backend data consistency with SQL and manage the defect lifecycle.',
+      'Functional, Regression, Smoke, and End-to-End Testing.',
+      'API Testing and Automation using REST Assured.',
+      'UI Automation using Selenium.',
+      'SQL and Backend Data Validation.',
+      'Defect Management and Verification.',
+    ],
+  },
+  {
+    id: 'product-collaboration',
+    code: '02',
+    title: 'Product & Client Collaboration',
+    items: [
+      'Requirements Analysis and Gap Identification.',
+      'Understanding Client Needs and Business Workflows.',
+      'Cross-functional Coordination.',
+      'Task Follow-up and Delivery Alignment.',
+      'Communication with Clients and Engineering Teams.',
     ],
   },
   {
     id: 'production-quality',
-    code: '02',
-    title: 'Production Quality & Release Support',
-    items: [
-      'Run post-deployment smoke tests on critical business workflows.',
-      'Investigate production issues with engineering teams and verify fixes.',
-      'Maintain release visibility through daily testing logs and quality reports.',
-    ],
-  },
-  {
-    id: 'coordination-collaboration',
     code: '03',
-    title: 'Cross-functional Coordination & Client Collaboration',
-    subtitle: 'Expanded ownership on the Rabeh platform.',
+    title: 'Production Quality',
     items: [
-      'Join client meetings to clarify requirements and change requests.',
-      'Translate business needs into actionable tasks across Backend, Frontend, UI/UX, and DevOps.',
-      'Track delivery priorities, unblock teams, and validate implemented features.',
+      'Production Smoke Testing.',
+      'Release Validation.',
+      'Issue Investigation and Client Support.',
+      'Regression Verification.',
     ],
   },
 ];
@@ -55,53 +57,46 @@ export const journeyMilestones: JourneyMilestone[] = [
   {
     id: 'milestone-2023',
     year: '2023',
-    title: 'Joining MegaDev & QA Foundations',
-    role: 'Software Test Engineer | Nov 2023',
+    title: 'QA Foundations & Manual Testing',
+    role: 'MegaDev · Software Test Engineer',
     summary:
-      'Started at MegaDev applying Computer Science and ISTQB CTFL foundations to real-world product delivery.',
+      'Started my professional journey at MegaDev, building practical experience in functional, API, and database testing.',
     achievements: [
-      'Designed and executed Functional, Regression, Smoke, and E2E test scenarios.',
-      'Validated backend behavior and data integrity using SQL and Postman.',
+      'Started my professional journey at MegaDev.',
+      'Built practical experience in functional, regression, and end-to-end testing.',
+      'Worked with Postman and SQL for API and database validation.',
     ],
-    focusTags: ['MegaDev', 'ISTQB CTFL', 'Manual & E2E', 'SQL'],
+    focusTags: ['MegaDev', 'Functional & E2E', 'Postman', 'SQL'],
   },
   {
     id: 'milestone-2024',
     year: '2024',
-    title: 'Sole QA Ownership Across Multiple Products',
-    role: 'Sole QA Engineer | Multi-Product Delivery',
+    title: 'Sole QA Ownership & Multi-Product Testing',
+    role: 'Sole QA Engineer · Multi-Product',
     summary:
-      'Owned end-to-end testing across Fatoora (ZATCA E-Invoicing), Accounting, Dar Elsokar, and Laborex.',
+      'Took ownership of QA activities across multiple products, business-critical workflows, and varying client configurations.',
     achievements: [
-      'Tested complex permission models, financial rules, and UAT configurations.',
-      'Maintained defect tracking, fix verification, and daily quality reports.',
+      'Took ownership of QA activities across multiple products.',
+      'Designed and executed business-critical test scenarios.',
+      'Managed defect reporting, verification, and regression cycles.',
+      'Worked with different client configurations and workflows.',
     ],
-    focusTags: ['QA Ownership', 'UAT', 'Fatoora / ZATCA', 'Accounting'],
+    focusTags: ['Sole QA Ownership', 'Test Design', 'Regression', 'Client Workflows'],
   },
   {
-    id: 'milestone-2025',
-    year: '2025',
-    title: 'API & UI Automation + Client Coordination',
+    id: 'milestone-2025-2026',
+    year: '2025–2026',
+    title: 'API Automation, Product Collaboration & Production Support',
     role: 'QA Automation & Product Collaboration',
     summary:
-      'Expanded into REST Assured and Selenium automation while leading cross-functional coordination on Rabeh.',
+      'Expanded into API and UI automation while collaborating with clients, coordinating cross-functional delivery, and supporting production releases.',
     achievements: [
-      'Built data-driven API & UI regression suites using Java, REST Assured, Selenium, and TestNG.',
-      'Clarified client change requests and coordinated delivery across Backend, Frontend, UI/UX, and DevOps.',
+      'Developed API regression automation using Java, REST Assured, and TestNG.',
+      'Implemented UI automation using Selenium.',
+      'Collaborated with clients and technical teams to clarify requirements.',
+      'Coordinated tasks and followed up on implementation and delivery.',
+      'Supported production releases, smoke testing, and issue investigation.',
     ],
-    focusTags: ['REST Assured', 'Selenium', 'TestNG', 'Client Collaboration'],
-  },
-  {
-    id: 'milestone-2026',
-    year: '2026',
-    title: 'Production Quality & QA Monitoring Agent',
-    role: 'MegaDev | Nov 2023 – Present',
-    summary:
-      'Championing production quality at MegaDev while building a personal QA Monitoring Agent with Java, REST Assured, and Telegram.',
-    achievements: [
-      'Owned post-deployment production smoke testing and customer issue investigation.',
-      'Built the QA Monitoring Agent to automate daily API health checks and alerts.',
-    ],
-    focusTags: ['Production Testing', 'Issue Investigation', 'QA Monitoring Agent'],
+    focusTags: ['REST Assured', 'Selenium', 'TestNG', 'Product Collaboration', 'Production Support'],
   },
 ];

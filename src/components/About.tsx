@@ -79,16 +79,13 @@ export const About: React.FC = () => {
                   <span>About Me</span>
                 </div>
                 <p className="text-sm sm:text-base text-[var(--ml-midnight)]/90 leading-relaxed">
-                  I’m Yousra, a Software Test Engineer at MegaDev who works across the full
-                  lifecycle—from clarifying requirements with clients and engineering teams to
-                  building API/UI automation and verifying production releases.
+                  I’m a Software Test Engineer at MegaDev, working across the software delivery
+                  lifecycle — from understanding client needs and analyzing requirements to testing
+                  implementations and supporting production releases.
                 </p>
                 <p className="text-sm sm:text-base text-[var(--ml-midnight)]/90 leading-relaxed">
-                  Serving as a sole tester taught me end-to-end ownership, strong communication,
-                  and product thinking.{' '}
-                  <strong className="font-semibold text-[var(--ml-midnight)]">
-                    Quality starts with understanding the problem, not just finding bugs.
-                  </strong>
+                  My experience as a sole QA engineer has strengthened my technical ownership,
+                  problem-solving, and ability to collaborate with cross-functional teams.
                 </p>
               </div>
             </Reveal>

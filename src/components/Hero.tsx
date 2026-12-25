@@ -80,9 +80,9 @@ export const Hero: React.FC = () => {
               transition={{ duration: 0.55, delay: 0.2 }}
               className="text-sm sm:text-base text-[var(--ml-soft)]/85 leading-relaxed max-w-xl"
             >
-              3+ years of hands-on experience in manual, API, and UI automation testing—combining
-              business requirement analysis, sole QA ownership, and cross-functional collaboration
-              to deliver reliable software.
+              Software Test Engineer with 3+ years of experience in manual and API testing, UI
+              automation, and product collaboration. I bridge business requirements and technical
+              implementation to deliver reliable software solutions.
             </motion.p>
 
             {/* CTA Buttons */}

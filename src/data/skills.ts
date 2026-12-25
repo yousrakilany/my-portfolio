@@ -43,8 +43,8 @@ export const skillGroups: SkillGroup[] = [
     subtitle: 'Cross-browser automated user journeys',
     accent: 'plum',
     skills: [
-      { name: 'Selenium WebDriver' },
       { name: 'Java' },
+      { name: 'Selenium WebDriver' },
       { name: 'TestNG' },
       { name: 'Playwright' },
       { name: 'Puppeteer' },
@@ -81,7 +81,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     id: 'collaboration',
-    title: 'Collaboration',
+    title: 'Product & Collaboration',
     subtitle: 'Product alignment, clients & team coordination',
     accent: 'lavender',
     skills: [

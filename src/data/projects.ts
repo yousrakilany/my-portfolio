@@ -6,6 +6,7 @@ export interface ProjectChallenge {
 export interface ProjectItem {
   id: string;
   featured?: boolean;
+  tier: 'primary' | 'other';
   title: string;
   subtitle: string;
   category: string;
@@ -26,6 +27,7 @@ export const projectsData: ProjectItem[] = [
   {
     id: 'rabeh-drivers-platform',
     featured: true,
+    tier: 'primary',
     title: 'Rabeh — Drivers Management Platform',
     subtitle: 'Main Featured Case Study · QA Ownership & Product Coordination',
     category: 'QA Ownership · API Automation · Product Coordination · Production Support',
@@ -79,6 +81,7 @@ export const projectsData: ProjectItem[] = [
   },
   {
     id: 'api-automation-framework',
+    tier: 'primary',
     title: 'API Automation Framework',
     subtitle: 'Java · REST Assured · TestNG',
     category: 'API Test Automation',
@@ -118,23 +121,25 @@ export const projectsData: ProjectItem[] = [
   },
   {
     id: 'accounting-module',
+    tier: 'primary',
     title: 'Accounting Module',
-    subtitle: 'Manual Testing · API Testing · SQL',
+    subtitle: 'Business Rules · API · SQL · Permissions',
     category: 'Financial & Data Integrity QA',
     shortDescription:
-      'Tested accounting workflows, business rules, API responses, permission scenarios, and SQL database consistency.',
+      'Validated accounting business rules, APIs, SQL database consistency, role permissions, and Create, View, Edit, and Delete scenarios.',
     role: 'Software Test Engineer',
-    technologies: ['Manual Testing', 'API Testing', 'SQL', 'Permissions Testing'],
+    technologies: ['Business Rules', 'API Testing', 'SQL', 'Permissions', 'CRUD Scenarios'],
     accentVariant: 'lilac',
     overview:
       'Verified core accounting workflows and financial business rules across UI, API, and database layers.',
     businessProblem:
       'Accounting modules require strict accuracy between user-facing calculations, API responses, role permissions, and persisted database records.',
     responsibilities: [
-      'Tested accounting workflows and business rules.',
-      'Validated API behavior and responses.',
-      'Used SQL to verify database records and data consistency.',
-      'Tested different permission scenarios.',
+      'Validated accounting business rules and financial workflows.',
+      'Performed API testing and verified responses.',
+      'Used SQL to validate database records and data consistency.',
+      'Tested role-based permission scenarios.',
+      'Executed Create, View, Edit, and Delete (CRUD) scenarios.',
     ],
     technicalApproach:
       'Cross-checked UI behavior against API payloads and ran direct SQL queries to confirm data integrity and role-based access rules.',
@@ -155,6 +160,7 @@ export const projectsData: ProjectItem[] = [
   },
   {
     id: 'fatoora-zatca',
+    tier: 'primary',
     title: 'Fatoora — E-Invoicing & ZATCA Integration',
     subtitle: 'Saudi Arabia · Manual Testing · UAT',
     category: 'E-Invoicing & Regulatory UAT',
@@ -192,6 +198,7 @@ export const projectsData: ProjectItem[] = [
   },
   {
     id: 'sigma-app',
+    tier: 'other',
     title: 'Sigma App — Education System',
     subtitle: 'Manual Testing · Regression Testing',
     category: 'Education Platform QA',
@@ -227,6 +234,7 @@ export const projectsData: ProjectItem[] = [
   },
   {
     id: 'dar-elsokar',
+    tier: 'other',
     title: 'Dar Elsokar — Medical System',
     subtitle: 'Requirements Analysis · Manual & API Testing',
     category: 'Healthcare System QA',
@@ -263,6 +271,7 @@ export const projectsData: ProjectItem[] = [
   },
   {
     id: 'task-manager-app',
+    tier: 'other',
     title: 'Task Manager Application',
     subtitle: 'Manual Testing · API Testing · SQL',
     category: 'Productivity & Data QA',
@@ -298,6 +307,7 @@ export const projectsData: ProjectItem[] = [
   },
   {
     id: 'laborex-distribution',
+    tier: 'other',
     title: 'Laborex Distribution System',
     subtitle: 'Manual Testing · Regression · End-to-End Scenarios',
     category: 'Distribution & Logistics QA',
@@ -333,22 +343,23 @@ export const projectsData: ProjectItem[] = [
   },
   {
     id: 'qa-monitoring-agent',
+    tier: 'primary',
     title: 'QA Monitoring Agent',
     subtitle: 'Personal Technical Project · Java · REST Assured · Telegram',
-    category: 'Personal QA Engineering Initiative',
+    category: 'Personal Technical Project',
     shortDescription:
-      'A personal initiative focused on automating daily smoke checks and providing visibility into system health through automated reports.',
+      'Personal technical project using Java and REST Assured for automated daily smoke checks, monitoring API responses and business indicators with Telegram reporting.',
     role: 'Creator & QA Engineer',
-    technologies: ['Java', 'REST Assured', 'Telegram', 'Smoke Automation'],
+    technologies: ['Java', 'REST Assured', 'Smoke Checks', 'Telegram Reporting'],
     accentVariant: 'rose',
     overview:
-      'A personal technical project built to automate daily smoke checks and deliver automated system health visibility via Telegram.',
+      'A personal technical project built with Java and REST Assured to automate daily smoke checks, monitor API responses and business indicators, and improve visibility into system health via Telegram reporting.',
     businessProblem:
       'Manual daily smoke checks take time and delay visibility when an environment or critical endpoint degrades.',
     responsibilities: [
-      'Designed the automated daily smoke check concept using Java and REST Assured.',
-      'Integrated automated reporting visibility via Telegram.',
-      'Project details and implementation status to be documented as development progresses.',
+      'Built automated daily smoke checks using Java and REST Assured.',
+      'Monitored API responses and key business indicators.',
+      'Integrated Telegram reporting to improve visibility into system health.',
     ],
     technicalApproach:
       'Combining Java and REST Assured smoke checks with automated Telegram notifications for fast quality visibility.',
