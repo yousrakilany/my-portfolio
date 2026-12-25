@@ -67,7 +67,7 @@ export const Navbar: React.FC = () => {
           className="group flex items-center gap-2.5 focus:outline-none"
         >
           <img
-            src="/yousra-qa-logo.png"
+            src={`${import.meta.env.BASE_URL}yousra-qa-logo.png`}
             alt="Yousra.QA logo"
             className="w-9 h-9 rounded-lg object-contain group-hover:scale-105 transition-transform"
           />

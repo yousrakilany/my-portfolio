@@ -11,7 +11,7 @@ export const Footer: React.FC = () => {
       <div className="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
         <div className="flex items-center gap-2.5 text-sm">
           <img
-            src="/yousra-qa-logo.png"
+            src={`${import.meta.env.BASE_URL}yousra-qa-logo.png`}
             alt="Yousra.QA logo"
             className="w-7 h-7 rounded-md object-contain"
           />
